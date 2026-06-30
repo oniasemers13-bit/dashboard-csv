@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard CSV</title>
+    <link rel="stylesheet" href="/static/css/estilos.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- ===== ENCABEZADO ===== -->
+    <header class="header">
+        <h1>📊 Dashboard de Visualización CSV</h1>
+        <p>Sube un archivo CSV para analizar sus datos de forma interactiva</p>
+    </header>
+
+    <main class="contenedor">
+
+        <!-- ===== ZONA DE CARGA ===== -->
+        <section class="zona-carga" id="zonaCarga">
+            <div class="drop-area" id="dropArea">
+                <div class="drop-icono">📂</div>
+                <p class="drop-texto">Arrastra y suelta tu archivo CSV aquí</p>
+                <p class="drop-sub">o</p>
+                <button class="btn-seleccionar" id="btnSeleccionar">Seleccionar archivo</button>
+                <input type="file" id="inputArchivo" accept=".csv" hidden>
+                <p class="drop-hint">Formatos soportados: CSV con coma, punto y coma, tabulación o pipe</p>
+            </div>
+            <div class="cargando" id="cargando" style="display:none;">
+                <div class="spinner"></div>
+                <p>Analizando archivo...</p>
+            </div>
+        </section>
+
+        <!-- ===== RESUMEN ===== -->
+        <section class="seccion" id="seccionResumen" style="display:none;">
+            <h2 class="seccion-titulo">📋 Resumen del Archivo</h2>
+            <div class="tarjetas" id="tarjetasResumen"></div>
+        </section>
+
+        <!-- ===== TIPOS DE COLUMNAS ===== -->
+        <section class="seccion" id="seccionTipos" style="display:none;">
+            <h2 class="seccion-titulo">🔍 Columnas Detectadas</h2>
+            <div class="tabla-scroll">
+                <table class="tabla" id="tablaTipos"></table>
+            </div>
+        </section>
+
+        <!-- ===== ESTADÍSTICAS ===== -->
+        <section class="seccion" id="seccionEstadisticas" style="display:none;">
+            <h2 class="seccion-titulo">📈 Estadísticas</h2>
+            <div class="tabla-scroll">
+                <table class="tabla" id="tablaEstadisticas"></table>
+            </div>
+        </section>
+
+        <!-- ===== PREVIEW DE DATOS ===== -->
+       <section class="seccion" id="seccionPreview" style="display:none;">
+    <h2 class="seccion-titulo">🗂️ Primeras 20 Filas</h2>
+    <div class="buscador-contenedor">
+        <input type="text" id="inputBuscador" placeholder="🔍 Buscar en la tabla..." class="input-buscador">
+    </div>
+    <div class="tabla-scroll">
+                <table class="tabla" id="tablaPreview"></table>
+            </div>
+    <div style="margin-top:1rem;">
+        <button class="btn-exportar" id="btnExportarCSV">⬇ Exportar tabla CSV</button>
+    </div>
+        </section>
+
+        <!-- ===== GRÁFICA ===== -->
+        <section class="seccion" id="seccionGrafica" style="display:none;">
+            <h2 class="seccion-titulo">📊 Visualización</h2>
+            <div class="controles-grafica">
+    <div class="control-grupo">
+        <label>Columna X</label>
+        <select id="selectX"></select>
+    </div>
+    <div class="control-grupo">
+        <label>Filtrar valor de X</label>
+        <select id="selectFiltroX">
+            <option value="">Todos</option>
+        </select>
+    </div>
+    <div class="control-grupo">
+        <label>Columna Y</label>
+        <select id="selectY"></select>
+    </div>
+    <div class="control-grupo">
+        <label>Tipo de gráfica</label>
+        <select id="selectTipo">
+            <option value="bar">Barras</option>
+            <option value="line">Línea</option>
+            <option value="pie">Pastel</option>
+            <option value="scatter">Dispersión</option>
+        </select>
+    </div>
+    <div class="control-grupo">
+        <label>Color</label>
+        <select id="selectColor">
+            <option value="morado">Morado/Azul</option>
+            <option value="rojo">Rojo/Naranja</option>
+            <option value="verde">Verde/Turquesa</option>
+            <option value="multicolor">Multicolor</option>
+        </select>
+    </div>
+    <button class="btn-graficar" id="btnGraficar">Generar gráfica</button>
+    <button class="btn-exportar" id="btnExportar">⬇ Exportar PNG</button>
+</div>
+
+<!-- Tarjetas de estadísticas de la gráfica -->
+<div class="stats-grafica" id="statsGrafica" style="display:none;">
+    <div class="stat-card" id="statMedia">
+        <div class="stat-valor" id="valorMedia">-</div>
+        <div class="stat-label">Media</div>
+    </div>
+    <div class="stat-card" id="statMediana">
+        <div class="stat-valor" id="valorMediana">-</div>
+        <div class="stat-label">Mediana</div>
+    </div>
+    <div class="stat-card" id="statModa">
+        <div class="stat-valor" id="valorModa">-</div>
+        <div class="stat-label">Moda</div>
+    </div>
+</div>
+            <div class="canvas-contenedor">
+                <canvas id="miGrafica"></canvas>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Dashboard CSV · Proyecto Universitario</p>
+    </footer>
+
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html>

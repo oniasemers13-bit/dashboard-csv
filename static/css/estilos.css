@@ -1,0 +1,347 @@
+/* =============================================================
+   estilos.css - Estilos del Dashboard CSV
+   ============================================================= */
+
+/* ----- Reset y base ----- */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8;
+    color: #2d3748;
+    min-height: 100vh;
+}
+
+/* ----- Header ----- */
+.header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2rem;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.header p {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* ----- Contenedor principal ----- */
+.contenedor {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* ----- Zona de carga ----- */
+.zona-carga {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.drop-area {
+    border: 2.5px dashed #667eea;
+    border-radius: 12px;
+    padding: 3rem 2rem;
+    text-align: center;
+    transition: background 0.2s;
+    cursor: pointer;
+}
+
+.drop-area.activo {
+    background: #eef2ff;
+}
+
+.drop-icono {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.drop-texto {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #4a5568;
+}
+
+.drop-sub {
+    color: #a0aec0;
+    margin: 0.5rem 0;
+}
+
+.drop-hint {
+    font-size: 0.8rem;
+    color: #a0aec0;
+    margin-top: 1rem;
+}
+
+.btn-seleccionar {
+    display: inline-block;
+    margin: 0.8rem 0;
+    padding: 0.7rem 2rem;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: opacity 0.2s;
+}
+
+.btn-seleccionar:hover {
+    opacity: 0.9;
+}
+
+/* ----- Spinner ----- */
+.cargando {
+    text-align: center;
+    padding: 2rem;
+    color: #667eea;
+}
+
+.spinner {
+    width: 48px;
+    height: 48px;
+    border: 5px solid #e2e8f0;
+    border-top-color: #667eea;
+    border-radius: 50%;
+    animation: girar 0.8s linear infinite;
+    margin: 0 auto 1rem;
+}
+
+@keyframes girar {
+    to { transform: rotate(360deg); }
+}
+
+/* ----- Secciones ----- */
+.seccion {
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.seccion-titulo {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 1.2rem;
+    color: #4a5568;
+    border-bottom: 2px solid #edf2f7;
+    padding-bottom: 0.6rem;
+}
+
+/* ----- Tarjetas de resumen ----- */
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1rem;
+}
+
+.tarjeta {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 12px;
+    padding: 1.2rem;
+    text-align: center;
+}
+
+.tarjeta-valor {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.tarjeta-label {
+    font-size: 0.85rem;
+    opacity: 0.9;
+    margin-top: 0.3rem;
+}
+
+/* ----- Tablas ----- */
+.tabla-scroll {
+    overflow-x: auto;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.tabla th {
+    background: #667eea;
+    color: white;
+    padding: 0.7rem 1rem;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.tabla td {
+    padding: 0.6rem 1rem;
+    border-bottom: 1px solid #edf2f7;
+    white-space: nowrap;
+}
+
+.tabla tr:hover td {
+    background: #f7fafc;
+}
+
+/* ----- Badge tipos ----- */
+.badge {
+    display: inline-block;
+    padding: 0.2rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.badge-numerica  { background: #c6f6d5; color: #276749; }
+.badge-texto     { background: #bee3f8; color: #2b6cb0; }
+.badge-fecha     { background: #feebc8; color: #c05621; }
+
+/* ----- Controles gráfica ----- */
+.controles-grafica {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: flex-end;
+    margin-bottom: 1.5rem;
+}
+
+.control-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    min-width: 150px;
+}
+
+.control-grupo label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #4a5568;
+}
+
+.control-grupo select {
+    padding: 0.5rem 0.8rem;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    background: white;
+    color: #2d3748;
+    cursor: pointer;
+}
+
+.control-grupo select:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.btn-graficar {
+    padding: 0.6rem 1.5rem;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: opacity 0.2s;
+    align-self: flex-end;
+}
+
+.btn-graficar:hover { opacity: 0.9; }
+
+.btn-exportar {
+    padding: 0.6rem 1.5rem;
+    background: #48bb78;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: opacity 0.2s;
+    align-self: flex-end;
+}
+
+.btn-exportar:hover { opacity: 0.9; }
+
+/* ----- Canvas gráfica ----- */
+.canvas-contenedor {
+    position: relative;
+    max-height: 450px;
+}
+
+/* ----- Footer ----- */
+.footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: #a0aec0;
+    font-size: 0.85rem;
+}
+
+/* ----- Responsive ----- */
+@media (max-width: 600px) {
+    .header h1 { font-size: 1.4rem; }
+    .contenedor { padding: 0 1rem; }
+    .controles-grafica { flex-direction: column; }
+/* ----- Stats de gráfica ----- */
+.stats-grafica {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 1.2rem 0;
+}
+
+.stat-card {
+    background: #f7fafc;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+}
+
+.stat-valor {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #667eea;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    color: #718096;
+    margin-top: 0.3rem;
+    font-weight: 600;
+}
+
+/* ----- Buscador ----- */
+.buscador-contenedor {
+    margin-bottom: 1rem;
+}
+
+.input-buscador {
+    width: 100%;
+    padding: 0.6rem 1rem;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: #2d3748;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input-buscador:focus {
+    border-color: #667eea;
+}
+}

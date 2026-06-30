@@ -1,0 +1,106 @@
+id,producto,categoria,marca,precio_compra,precio_venta,stock,stock_minimo,unidad,proveedor,fecha_ingreso,estado
+1,Laptop Dell Inspiron,Electronica,Dell,750,1200,45,10,unidad,TechSupply,2024-01-05,Activo
+2,Mouse Logitech M305,Electronica,Logitech,15,35,200,20,unidad,TechSupply,2024-01-05,Activo
+3,Teclado Mecanico RGB,Electronica,Redragon,40,90,80,15,unidad,GameZone,2024-01-06,Activo
+4,Monitor LG 24",Electronica,LG,180,320,30,5,unidad,TechSupply,2024-01-07,Activo
+5,Silla Ergonomica,Muebles,ErgoMax,150,350,20,3,unidad,OfficePro,2024-01-08,Activo
+6,Mesa de Escritorio,Muebles,WorkSpace,120,280,15,3,unidad,OfficePro,2024-01-08,Activo
+7,Auriculares Sony,Electronica,Sony,60,130,90,10,unidad,SoundStore,2024-01-09,Activo
+8,Webcam HD 1080p,Electronica,Logitech,45,95,60,10,unidad,TechSupply,2024-01-10,Activo
+9,Cable HDMI 2m,Electronica,Generico,5,15,500,50,unidad,CableWorld,2024-01-10,Activo
+10,Disco Duro 1TB,Electronica,Seagate,55,110,70,10,unidad,TechSupply,2024-01-11,Activo
+11,Memoria USB 64GB,Electronica,Kingston,8,20,300,30,unidad,TechSupply,2024-01-11,Activo
+12,Impresora HP,Electronica,HP,120,250,25,5,unidad,PrintPro,2024-01-12,Activo
+13,Cartucho Tinta Negro,Electronica,HP,10,25,150,20,unidad,PrintPro,2024-01-12,Activo
+14,Papel A4 Resma,Papeleria,Navigator,4,9,400,50,resma,PaperMax,2024-01-13,Activo
+15,Boligrafo Azul x10,Papeleria,Bic,2,5,600,100,caja,PaperMax,2024-01-13,Activo
+16,Cuaderno 100 hojas,Papeleria,Norma,1,3,800,100,unidad,PaperMax,2024-01-14,Activo
+17,Marcador Permanente,Papeleria,Sharpie,1,3,400,50,unidad,PaperMax,2024-01-14,Activo
+18,Tijeras Oficina,Papeleria,Maped,2,5,200,20,unidad,PaperMax,2024-01-15,Activo
+19,Grapadora,Papeleria,Rapid,8,18,100,10,unidad,OfficePro,2024-01-15,Activo
+20,Grapas x1000,Papeleria,Rapid,1,3,500,50,caja,OfficePro,2024-01-15,Activo
+21,Archivador A4,Papeleria,Leitz,3,7,300,30,unidad,PaperMax,2024-01-16,Activo
+22,Cinta Adhesiva,Papeleria,Scotch,1,3,600,60,unidad,PaperMax,2024-01-16,Activo
+23,Calculadora Cientifica,Electronica,Casio,20,45,80,10,unidad,TechSupply,2024-01-17,Activo
+24,Proyector Epson,Electronica,Epson,400,800,10,2,unidad,TechSupply,2024-01-18,Activo
+25,Pizarra Blanca 120x90,Muebles,Quartet,50,110,12,2,unidad,OfficePro,2024-01-18,Activo
+26,Marcador Pizarra x4,Papeleria,Expo,3,7,300,30,set,PaperMax,2024-01-19,Activo
+27,Borrador Pizarra,Papeleria,Quartet,2,5,200,20,unidad,PaperMax,2024-01-19,Activo
+28,Telefono IP,Electronica,Cisco,80,160,20,3,unidad,TechSupply,2024-01-20,Activo
+29,Router WiFi,Electronica,TP-Link,45,95,15,3,unidad,NetPro,2024-01-20,Activo
+30,Cable de Red 5m,Electronica,Generico,3,8,400,40,unidad,NetPro,2024-01-21,Activo
+31,Switch 8 puertos,Electronica,TP-Link,30,65,10,2,unidad,NetPro,2024-01-21,Activo
+32,UPS 1000VA,Electronica,APC,90,180,8,2,unidad,TechSupply,2024-01-22,Activo
+33,Regleta 6 tomas,Electronica,Philips,12,28,100,10,unidad,TechSupply,2024-01-22,Activo
+34,Lampara LED Escritorio,Hogar,Philips,18,40,60,10,unidad,LightPro,2024-01-23,Activo
+35,Sello de Goma,Papeleria,Trodat,15,35,50,5,unidad,PaperMax,2024-01-23,Activo
+36,Almohadilla Sello,Papeleria,Trodat,3,7,100,10,unidad,PaperMax,2024-01-24,Activo
+37,Carpeta Manila,Papeleria,Generico,0,1,1000,100,unidad,PaperMax,2024-01-24,Activo
+38,Sobre Manila,Papeleria,Generico,0,1,1000,100,unidad,PaperMax,2024-01-25,Activo
+39,Corrector Liquido,Papeleria,Bic,1,3,300,30,unidad,PaperMax,2024-01-25,Activo
+40,Resaltador x5,Papeleria,Stabilo,3,7,200,20,set,PaperMax,2024-01-26,Activo
+41,Mochila Ejecutiva,Accesorios,Samsonite,60,130,30,5,unidad,BagPro,2024-01-26,Activo
+42,Porta Documentos,Accesorios,Generico,8,18,80,10,unidad,BagPro,2024-01-27,Activo
+43,Agenda 2024,Papeleria,Quo Vadis,10,22,100,10,unidad,PaperMax,2024-01-27,Activo
+44,Post-it x100,Papeleria,3M,4,9,400,40,paquete,PaperMax,2024-01-28,Activo
+45,Clips x100,Papeleria,Generico,1,2,600,60,caja,PaperMax,2024-01-28,Activo
+46,Perforadora,Papeleria,Leitz,10,22,50,5,unidad,OfficePro,2024-01-29,Activo
+47,Sacapuntas Electrico,Papeleria,X-Acto,15,35,40,5,unidad,PaperMax,2024-01-29,Activo
+48,Bandeja Papeles,Muebles,Fellowes,12,28,60,5,unidad,OfficePro,2024-01-30,Activo
+49,Organizador Cajones,Muebles,Ikea,20,45,40,5,unidad,OfficePro,2024-01-30,Activo
+50,Destructora Papel,Electronica,Fellowes,80,170,8,1,unidad,OfficePro,2024-01-31,Activo
+51,Toner Laser Negro,Electronica,HP,35,75,60,10,unidad,PrintPro,2024-02-01,Activo
+52,Papel Fotografico A4,Papeleria,Epson,8,18,200,20,paquete,PrintPro,2024-02-01,Activo
+53,Disco SSD 500GB,Electronica,Samsung,70,140,40,5,unidad,TechSupply,2024-02-02,Activo
+54,RAM 8GB DDR4,Electronica,Kingston,30,65,50,5,unidad,TechSupply,2024-02-02,Activo
+55,Fuente Poder 600W,Electronica,Corsair,50,105,20,3,unidad,TechSupply,2024-02-03,Activo
+56,Gabinete PC,Electronica,NZXT,60,125,10,2,unidad,TechSupply,2024-02-03,Activo
+57,Ventilador PC,Electronica,Cooler Master,15,35,40,5,unidad,TechSupply,2024-02-04,Activo
+58,Pasta Termica,Electronica,Arctic,3,8,100,10,unidad,TechSupply,2024-02-04,Activo
+59,Tarjeta Grafica,Electronica,NVIDIA,300,580,8,1,unidad,TechSupply,2024-02-05,Activo
+60,Procesador Intel i5,Electronica,Intel,180,350,10,2,unidad,TechSupply,2024-02-05,Activo
+61,Placa Madre ATX,Electronica,ASUS,120,240,10,2,unidad,TechSupply,2024-02-06,Activo
+62,Tablet Android,Electronica,Samsung,150,300,20,3,unidad,TechSupply,2024-02-06,Activo
+63,Funda Tablet,Accesorios,Generico,8,18,60,10,unidad,BagPro,2024-02-07,Activo
+64,Cargador USB-C,Electronica,Anker,10,25,150,15,unidad,TechSupply,2024-02-07,Activo
+65,Cable USB-C 1m,Electronica,Baseus,4,10,300,30,unidad,CableWorld,2024-02-08,Activo
+66,Hub USB 4 puertos,Electronica,Anker,20,45,80,10,unidad,TechSupply,2024-02-08,Activo
+67,Adaptador HDMI-VGA,Electronica,Generico,6,15,100,10,unidad,CableWorld,2024-02-09,Activo
+68,Soporte Monitor,Muebles,Ergotron,40,85,25,3,unidad,OfficePro,2024-02-09,Activo
+69,Soporte Laptop,Muebles,Nexstand,25,55,30,5,unidad,OfficePro,2024-02-10,Activo
+70,Almohadilla Raton,Accesorios,Logitech,8,18,200,20,unidad,TechSupply,2024-02-10,Activo
+71,Camara Web 4K,Electronica,Logitech,90,180,20,3,unidad,TechSupply,2024-02-11,Activo
+72,Microfono USB,Electronica,Blue,70,145,15,3,unidad,SoundStore,2024-02-11,Activo
+73,Parlantes 2.1,Electronica,Edifier,55,115,20,3,unidad,SoundStore,2024-02-12,Activo
+74,Auriculares Gamer,Electronica,HyperX,65,135,25,5,unidad,GameZone,2024-02-12,Activo
+75,Control Xbox,Electronica,Microsoft,50,100,15,3,unidad,GameZone,2024-02-13,Activo
+76,Silla Gamer,Muebles,DXRacer,200,420,8,1,unidad,GameZone,2024-02-13,Activo
+77,Escritorio Gamer,Muebles,Arozzi,180,380,5,1,unidad,GameZone,2024-02-14,Activo
+78,Luz LED RGB,Hogar,Govee,15,35,80,10,unidad,LightPro,2024-02-14,Activo
+79,Tira LED 5m,Hogar,Govee,20,45,60,10,unidad,LightPro,2024-02-15,Activo
+80,Ventilador Mesa,Hogar,Xiaomi,25,55,40,5,unidad,LightPro,2024-02-15,Activo
+81,Extension Electrica 3m,Hogar,Philips,10,22,100,10,unidad,LightPro,2024-02-16,Activo
+82,Bateria Externa 20000,Electronica,Xiaomi,25,55,50,10,unidad,TechSupply,2024-02-16,Activo
+83,Soporte Celular,Accesorios,Generico,5,12,200,20,unidad,BagPro,2024-02-17,Activo
+84,Funda Laptop 15",Accesorios,Tucano,20,45,50,5,unidad,BagPro,2024-02-17,Activo
+85,Maletin Laptop,Accesorios,Samsonite,45,95,20,3,unidad,BagPro,2024-02-18,Activo
+86,Limpiador Pantalla,Hogar,Fellowes,5,12,300,30,unidad,OfficePro,2024-02-18,Activo
+87,Spray Aire Comprimido,Hogar,Fellowes,6,14,200,20,unidad,OfficePro,2024-02-19,Activo
+88,Gel Antibacterial,Hogar,Dettol,3,7,500,50,unidad,CleanPro,2024-02-19,Activo
+89,Mascarillas x50,Hogar,3M,8,18,200,20,caja,CleanPro,2024-02-20,Activo
+90,Guantes Latex x100,Hogar,Generico,5,12,150,15,caja,CleanPro,2024-02-20,Activo
+91,Dispensador Jabon,Hogar,Kimberly,15,35,30,5,unidad,CleanPro,2024-02-21,Activo
+92,Papel Higienico x12,Hogar,Scott,6,13,200,20,paquete,CleanPro,2024-02-21,Activo
+93,Toallas Papel x6,Hogar,Scott,4,9,200,20,paquete,CleanPro,2024-02-22,Activo
+94,Bolsas Basura x30,Hogar,Generico,3,7,300,30,paquete,CleanPro,2024-02-22,Activo
+95,Escoba,Hogar,Generico,5,12,20,3,unidad,CleanPro,2024-02-23,Activo
+96,Trapeador,Hogar,Generico,6,14,15,3,unidad,CleanPro,2024-02-23,Activo
+97,Recogedor,Hogar,Generico,4,9,20,3,unidad,CleanPro,2024-02-24,Activo
+98,Desinfectante 1L,Hogar,Lysol,4,9,200,20,unidad,CleanPro,2024-02-24,Activo
+99,Detergente 2kg,Hogar,Ariel,6,13,150,15,unidad,CleanPro,2024-02-25,Activo
+100,Limpiavidrios 500ml,Hogar,Windex,3,7,200,20,unidad,CleanPro,2024-02-25,Activo
+101,Extintor 5kg,Seguridad,Kidde,40,85,10,2,unidad,SafePro,2024-02-26,Activo
+102,Botiquin Primeros Auxilios,Seguridad,Johnson,25,55,8,1,unidad,SafePro,2024-02-26,Activo
+103,Casco Seguridad,Seguridad,3M,12,28,20,3,unidad,SafePro,2024-02-27,Activo
+104,Chaleco Reflectivo,Seguridad,Generico,8,18,30,5,unidad,SafePro,2024-02-27,Activo
+105,Candado Seguridad,Seguridad,Master,10,22,40,5,unidad,SafePro,2024-02-28,Activo
